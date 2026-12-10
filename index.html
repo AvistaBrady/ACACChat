@@ -95,7 +95,19 @@
     </footer>
 
     <!-- Put Chat Widget 1 Line Below -->
-    
+    <script type="text/javascript">
+  (function(w, d, x, id){
+    s=d.createElement('script');
+    s.src='https://chubbyracoon.my.connect.aws/connectwidget/static/amazon-connect-chat-interface-client.js';
+    s.async=1;
+    s.id=id;
+    d.getElementsByTagName('head')[0].appendChild(s);
+    w[x] =  w[x] || function() { (w[x].ac = w[x].ac || []).push(arguments) };
+  })(window, document, 'amazon_connect', '5f8e60da-4f8c-4d14-8a6d-4b4ef8ab1a24');
+  amazon_connect('styles', { iconType: 'CHAT', openChat: { color: '#ffffff', backgroundColor: '#123456' }, closeChat: { color: '#ffffff', backgroundColor: '#123456'} });
+  amazon_connect('snippetId', 'QVFJREFIaEpHUU50VXhqTTNoaVBSbzVPOVREOVh3LzI2M0R2QkptVytHQzNnclVnblFHb1M3ZlFRTisxN0w2MjRPOUFybUtOQUFBQWJqQnNCZ2txaGtpRzl3MEJCd2FnWHpCZEFnRUFNRmdHQ1NxR1NJYjNEUUVIQVRBZUJnbGdoa2dCWlFNRUFTNHdFUVFNbjhic29ScnhCN2Vvcy9KWkFnRVFnQ3Z1ODQyb2ZDL2kvZ1B4M1REOTR1UnIvYWUybDcxbWZzWCtzanE4OWxqZktzNmpHQm01NWtuYlhYOEw6OkFzNjcrRS9nZVplV3cwa3dvM1drUk90SGx2Unhsell2cTZtRnZhR21GUEVzZDAxL0hKT1p6UzI1dDJvelBaNzBJRlQ0RVFSNU8rQ0tEQU9iWVJXNmt3cmZndGNzQlRleEFzbldLRGhCODJQNHhQUEE1SWRlZ2huR0hEUGtpT0ZJZUtJZm1ibTI3MUFPbjd1QWtkL2wrNURIazBJQjdNbz0=');
+  amazon_connect('supportedMessagingContentTypes', [ 'text/plain', 'text/markdown', 'application/vnd.amazonaws.connect.message.interactive', 'application/vnd.amazonaws.connect.message.interactive.response' ]);
+</script>
     <!-- Chat Widget Above -->
   </body>
 </html>
